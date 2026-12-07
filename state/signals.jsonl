@@ -81,3 +81,4 @@
 {"t": 1796458187.7150774, "type": "scan", "mint": "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump", "symbol": "QI", "entry_price": 0.003930830954016212, "entry_mcap": 3922252.16808106, "p1": 0.003143, "p6": 0.002418, "p24": 0.002122}
 {"t": 1796458188.5073142, "type": "scan", "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump", "symbol": "SQI", "entry_price": 0.0002752094486179581, "entry_mcap": 260714.493711141, "p1": 0.0001865, "p6": 0.0001761, "p24": 0.0001822}
 {"t": 1796529384.818318, "type": "scan", "mint": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump", "symbol": "QAURA", "entry_price": 0.00044210904603270536, "entry_mcap": 454528.383863884, "p1": 3.721e-05, "p6": 3.721e-05}
+{"t": 1796610558.343672, "type": "scan", "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump", "symbol": "QBTC", "entry_price": 0.00016774170793006454, "entry_mcap": 162834.278273921}
