@@ -82,4 +82,5 @@
 {"t": 1796458188.5073142, "type": "scan", "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump", "symbol": "SQI", "entry_price": 0.0002752094486179581, "entry_mcap": 260714.493711141, "p1": 0.0001865, "p6": 0.0001761, "p24": 0.0001822}
 {"t": 1796529384.818318, "type": "scan", "mint": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump", "symbol": "QAURA", "entry_price": 0.00044210904603270536, "entry_mcap": 454528.383863884, "p1": 3.721e-05, "p6": 3.721e-05, "p24": 1.687e-06}
 {"t": 1796610558.343672, "type": "scan", "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump", "symbol": "QBTC", "entry_price": 0.00016774170793006454, "entry_mcap": 162834.278273921, "p1": 0.0001643, "p6": 0.0001643, "p24": 6.812e-05}
-{"t": 1796770165.0446246, "type": "scan", "mint": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump", "symbol": "SATINU", "entry_price": 0.00027805403448846847, "entry_mcap": 277222.001782357}
+{"t": 1796770165.0446246, "type": "scan", "mint": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump", "symbol": "SATINU", "entry_price": 0.00027805403448846847, "entry_mcap": 277222.001782357, "p1": 3.999e-06, "p6": 3.999e-06}
+{"t": 1796800890.9138768, "type": "scan", "mint": "EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump", "symbol": "BITCAT", "entry_price": 0.00032989478298956767, "entry_mcap": 326120.30306503}
