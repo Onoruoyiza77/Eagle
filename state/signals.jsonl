@@ -93,5 +93,7 @@
 {"t": 1797859438.0617423, "type": "scan", "mint": "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump", "symbol": "SLOP", "entry_price": 8.769649348221772e-05, "entry_mcap": 83710.8189053246, "p1": 4.827e-05, "p6": 4.827e-05, "p24": 5.24e-05}
 {"t": 1797908222.8194573, "type": "scan", "mint": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump", "symbol": "BANTHROPIC", "entry_price": 0.002157094282166832, "entry_mcap": 2169420.94812236, "p1": 0.0003747, "p6": 0.0003747, "p24": 1.579e-06}
 {"t": 1797959970.5419517, "type": "scan", "mint": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump", "symbol": "Cheese", "entry_price": 0.0007141604600846432, "entry_mcap": 688530.081799948, "p1": 0.0004783, "p6": 0.0004193, "p24": 0.00037}
-{"t": 1798042399.983333, "type": "scan", "mint": "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ", "symbol": "DOUGH", "entry_price": 0.00014207017647599037, "entry_mcap": 137044.776639894, "p1": 0.000168}
-{"t": 1798042400.970629, "type": "scan", "mint": "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump", "symbol": "GRINCH", "entry_price": 0.00043534211072145915, "entry_mcap": 429868.797159282, "p1": 0.000291}
+{"t": 1798042399.983333, "type": "scan", "mint": "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ", "symbol": "DOUGH", "entry_price": 0.00014207017647599037, "entry_mcap": 137044.776639894, "p1": 0.000168, "p6": 0.0001402}
+{"t": 1798042400.970629, "type": "scan", "mint": "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump", "symbol": "GRINCH", "entry_price": 0.00043534211072145915, "entry_mcap": 429868.797159282, "p1": 0.000291, "p6": 0.0001609}
+{"t": 1798076284.7119405, "type": "scan", "mint": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump", "symbol": "Pilly", "entry_price": 0.0005043645772885542, "entry_mcap": 486139.742097454}
+{"t": 1798076285.680115, "type": "scan", "mint": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler", "symbol": "Grinch", "entry_price": 0.00014884217372406933, "entry_mcap": 144105.112494161}
