@@ -101,4 +101,4 @@
 {"t": 1798145120.4380713, "type": "scan", "mint": "CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump", "symbol": "GPRO", "entry_price": 0.0001309675569394409, "entry_mcap": 133280.52182912, "p1": 0.0001295, "p6": 5.241e-08, "p24": 7.468e-05}
 {"t": 1798210020.785299, "type": "scan", "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump", "symbol": "ZECT", "entry_price": 0.00034315413071407306, "entry_mcap": 327703.446753635, "p1": 0.000202, "p6": 0.0002014}
 {"t": 1798244417.7697515, "type": "scan", "mint": "49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump", "symbol": "wobbles", "entry_price": 0.0001112854601539615, "entry_mcap": 108340.60082343, "p1": 1.435e-06, "p6": 1.435e-06}
-{"t": 1798266106.1342142, "type": "scan", "mint": "8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump", "symbol": "JESUS", "entry_price": 0.00010399286491022359, "entry_mcap": 103536.759793815}
+{"t": 1798266106.1342142, "type": "scan", "mint": "8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump", "symbol": "JESUS", "entry_price": 0.00010399286491022359, "entry_mcap": 103536.759793815, "p1": 0}
