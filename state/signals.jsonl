@@ -106,4 +106,4 @@
 {"t": 1798454293.1340163, "type": "scan", "mint": "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump", "symbol": "BONNIE", "entry_price": 0.0009388318018252942, "entry_mcap": 919296.875979206, "p1": 0.0004689, "p6": 1.291e-06, "p24": 1.36e-06}
 {"t": 1798544325.9314752, "type": "scan", "mint": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump", "symbol": "2027", "entry_price": 0.0017408934579186297, "entry_mcap": 1740893.458, "p1": 0, "p6": 0.001416}
 {"t": 1798544326.5021892, "type": "scan", "mint": "6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump", "symbol": "CLANK", "entry_price": 9.041368290634054e-05, "entry_mcap": 89547.5357799667, "p1": 0, "p6": 4.853e-05}
-{"t": 1798571249.7250328, "type": "scan", "mint": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh", "symbol": "Max", "entry_price": 0.000923993029865649, "entry_mcap": 915669.03964825}
+{"t": 1798571249.7250328, "type": "scan", "mint": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh", "symbol": "Max", "entry_price": 0.000923993029865649, "entry_mcap": 915669.03964825, "p1": 0.001758}
